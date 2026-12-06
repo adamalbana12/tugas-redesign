@@ -1,0 +1,11 @@
+Letakkan file gambar aset Anda di dalam folder ini dengan nama berikut:
+- hero-tugu.jpg
+- poster-hari-jadi.jpg
+- berita-1.jpg
+- berita-2.jpg
+- berita-3.jpg
+- sekda.png
+- umkm-1.jpg
+- umkm-2.jpg
+- umkm-3.jpg
+- umkm-4.jpg
